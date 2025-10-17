@@ -1,2 +1,3 @@
 # Robot-Framework
-code for login, sign up and forget password
+git checkout careers_module
+git pull origin careers_module
